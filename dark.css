@@ -1,0 +1,43 @@
+body.dark{
+    background:#111827;
+    color:#fff;
+}
+
+body.dark header{
+    background:#1f2937;
+}
+
+body.dark .card{
+    background:#1f2937;
+    color:white;
+}
+
+body.dark .task-form{
+    background:#1f2937;
+}
+
+body.dark .task{
+    background:#1f2937;
+    color:white;
+}
+
+body.dark .tools input,
+body.dark .tools select,
+body.dark .task-form input,
+body.dark .task-form textarea,
+body.dark .task-form select{
+
+    background:#374151;
+    color:white;
+    border:2px solid #555;
+
+}
+
+body.dark footer{
+    color:#ddd;
+}
+
+body.dark .date{
+    background:#555;
+    color:white;
+}

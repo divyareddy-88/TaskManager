@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager Pro</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/dark.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+<header>
+
+    <h1>
+        <i class="fa-solid fa-list-check"></i>
+        Task Manager Pro
+    </h1>
+
+    <button id="themeBtn">
+        🌙 Dark Mode
+    </button>
+
+</header>
+
+<section class="stats">
+
+    <div class="card">
+        <h2 id="totalTasks">0</h2>
+        <p>Total Tasks</p>
+    </div>
+
+    <div class="card">
+        <h2 id="completedTasks">0</h2>
+        <p>Completed</p>
+    </div>
+
+    <div class="card">
+        <h2 id="pendingTasks">0</h2>
+        <p>Pending</p>
+    </div>
+
+    <div class="card">
+        <h2 id="highPriorityTasks">0</h2>
+        <p>High Priority</p>
+    </div>
+
+</section>
+
+<section class="task-form">
+
+    <input
+        type="text"
+        id="taskName"
+        placeholder="Task Name">
+
+    <textarea
+        id="taskDescription"
+        placeholder="Task Description"></textarea>
+
+    <select id="priority">
+
+        <option value="Low">Low</option>
+
+        <option value="Medium">Medium</option>
+
+        <option value="High">High</option>
+
+    </select>
+
+    <input
+        type="date"
+        id="dueDate">
+
+    <button id="addTaskBtn">
+        <i class="fa-solid fa-plus"></i>
+        Add Task
+    </button>
+
+</section>
+
+<section class="tools">
+
+    <input
+        type="text"
+        id="searchTask"
+        placeholder="Search Task">
+
+    <select id="filterTasks">
+
+        <option value="all">All</option>
+
+        <option value="completed">Completed</option>
+
+        <option value="pending">Pending</option>
+
+        <option value="high">High Priority</option>
+
+    </select>
+
+    <button id="exportBtn">
+        Export JSON
+    </button>
+
+    <label class="importBtn">
+
+        Import JSON
+
+        <input
+            type="file"
+            id="importFile"
+            hidden>
+
+    </label>
+
+</section>
+
+<section>
+
+    <ul id="taskList">
+
+    </ul>
+
+</section>
+
+<template id="taskTemplate">
+
+<li class="task">
+
+    <div class="task-left">
+
+        <h3 class="title"></h3>
+
+        <p class="description"></p>
+
+        <span class="priority"></span>
+
+        <span class="date"></span>
+
+    </div>
+
+    <div class="task-right">
+
+        <button class="completeBtn">
+
+            <i class="fa-solid fa-check"></i>
+
+        </button>
+
+        <button class="editBtn">
+
+            <i class="fa-solid fa-pen"></i>
+
+        </button>
+
+        <button class="deleteBtn">
+
+            <i class="fa-solid fa-trash"></i>
+
+        </button>
+
+    </div>
+
+</li>
+
+</template>
+
+<footer>
+
+    <p>
+
+        © 2026 Task Manager Pro
+
+    </p>
+
+</footer>
+
+<script type="module" src="js/main.js"></script>
+
+</body>
+</html>
